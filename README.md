@@ -1,4 +1,4 @@
-# Estudios de vivienda: Ecuador (894 estudios abiertos de Aptología)
+# Estudios de vivienda: Ecuador (895 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-ecuador-f3243/
 
@@ -898,5 +898,6 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [¿Qué tan desiguales son los precios de venta en Quito Tenis, Quito (Ecuador)? Gini de 0,23 y el m² del 10 % más caro vale 3,1 veces el del 10 % más barato (dici](https://elbroker.github.io/aptologia-estudios-ecuador-f3243/desigualdad-precios-m2-venta-quito-tenis-quito-ecuador.html) | <https://www.aptologia.com/estudios/desigualdad-precios-m2-venta-quito-tenis-quito-ecuador> |
 | [¿Qué tan desiguales son los precios de venta en Samborondón, Guayaquil (Ecuador)? Gini de 0,19 y el m² del 10 % más caro vale 2,4 veces el del 10 % más barato (](https://elbroker.github.io/aptologia-estudios-ecuador-f3243/desigualdad-precios-m2-venta-samborondon-guayaquil-ecuador.html) | <https://www.aptologia.com/estudios/desigualdad-precios-m2-venta-samborondon-guayaquil-ecuador> |
 | [¿Qué tan desiguales son los precios de venta en Sur de Quito, Quito (Ecuador)? Gini de 0,25 y el m² del 10 % más caro vale 3,2 veces el del 10 % más barato (dic](https://elbroker.github.io/aptologia-estudios-ecuador-f3243/desigualdad-precios-m2-venta-sur-de-quito-quito-ecuador.html) | <https://www.aptologia.com/estudios/desigualdad-precios-m2-venta-sur-de-quito-quito-ecuador> |
+| [¿Qué tan desiguales son los precios de venta en Tumbaco, Quito (Ecuador)? Gini de 0,16 y el m² del 10 % más caro vale 2,1 veces el del 10 % más barato (diciembr](https://elbroker.github.io/aptologia-estudios-ecuador-f3243/desigualdad-precios-m2-venta-tumbaco-quito-ecuador.html) | <https://www.aptologia.com/estudios/desigualdad-precios-m2-venta-tumbaco-quito-ecuador> |
 
 Metodología: https://www.aptologia.com/datos/metodologia · Licencia: CC BY 4.0, citar «Fuente: Aptología».
