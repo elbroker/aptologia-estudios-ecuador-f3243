@@ -1,4 +1,4 @@
-# Estudios de vivienda: Ecuador (1095 estudios abiertos de Aptología)
+# Estudios de vivienda: Ecuador (1096 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-ecuador-f3243/
 
@@ -502,6 +502,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Cuenca (Ecuador) vs Quimper (Francia): Quimper (Francia) es 1,3 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-ecuador-f3243/comparar-venta-cuenca-ec-vs-quimper-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-cuenca-ec-vs-quimper-fr> |
 | [Venta en Cuenca (Ecuador) vs Quito (Ecuador): Cuenca (Ecuador) es 1,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-ecuador-f3243/comparar-venta-cuenca-vs-quito.html) | <https://www.aptologia.com/estudios/comparar-venta-cuenca-vs-quito> |
 | [Venta en Cuenca (Ecuador) vs Reims (Francia): Reims (Francia) es 1,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-ecuador-f3243/comparar-venta-cuenca-ec-vs-reims-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-cuenca-ec-vs-reims-fr> |
+| [Venta en Cuenca (Ecuador) vs Rennes (Francia): Rennes (Francia) es 1,5 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-ecuador-f3243/comparar-venta-cuenca-ec-vs-rennes-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-cuenca-ec-vs-rennes-fr> |
 | [Venta en Cuenca (Ecuador) vs Riacho Fundo (Brasil): Cuenca (Ecuador) es 1,8 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-ecuador-f3243/comparar-venta-cuenca-ec-vs-riacho-fundo-br.html) | <https://www.aptologia.com/estudios/comparar-venta-cuenca-ec-vs-riacho-fundo-br> |
 | [Venta en Cuenca (Ecuador) vs Ribeira Grande (Portugal): Ribeira Grande (Portugal) es 2,3 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-ecuador-f3243/comparar-venta-cuenca-ec-vs-ribeira-grande-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-cuenca-ec-vs-ribeira-grande-pt> |
 | [Venta en Cuenca (Ecuador) vs Richmond (Canadá): Richmond (Canadá) es 4,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-ecuador-f3243/comparar-venta-cuenca-ec-vs-richmond-ca.html) | <https://www.aptologia.com/estudios/comparar-venta-cuenca-ec-vs-richmond-ca> |
