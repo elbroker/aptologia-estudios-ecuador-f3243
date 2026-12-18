@@ -1,4 +1,4 @@
-# Estudios de vivienda: Ecuador (1094 estudios abiertos de Aptología)
+# Estudios de vivienda: Ecuador (1095 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-ecuador-f3243/
 
@@ -604,6 +604,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Cuenca (Ecuador) vs West Vancouver (Canadá): West Vancouver (Canadá) es 13,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-ecuador-f3243/comparar-venta-cuenca-ec-vs-west-vancouver-ca.html) | <https://www.aptologia.com/estudios/comparar-venta-cuenca-ec-vs-west-vancouver-ca> |
 | [Venta en Cuenca (Ecuador) vs Yerba Buena (Argentina): Yerba Buena (Argentina) es 1,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-ecuador-f3243/comparar-venta-cuenca-ec-vs-yerba-buena-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-cuenca-ec-vs-yerba-buena-ar> |
 | [Venta en Cuenca (Ecuador) vs Zapallar (Chile): Zapallar (Chile) es 4,9 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-ecuador-f3243/comparar-venta-cuenca-ec-vs-zapallar-cl.html) | <https://www.aptologia.com/estudios/comparar-venta-cuenca-ec-vs-zapallar-cl> |
+| [Venta en Cuenca (Ecuador) vs Zaragoza (España): Zaragoza (España) es 1,6 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-ecuador-f3243/comparar-venta-cuenca-ec-vs-zaragoza-es.html) | <https://www.aptologia.com/estudios/comparar-venta-cuenca-ec-vs-zaragoza-es> |
 | [Venta en Cuenca (Ecuador) vs Évora (Portugal): Évora (Portugal) es 2,3 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-ecuador-f3243/comparar-venta-cuenca-ec-vs-evora-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-cuenca-ec-vs-evora-pt> |
 | [Venta en Cuenca (Ecuador) vs Ílhavo (Portugal): Ílhavo (Portugal) es 2,3 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-ecuador-f3243/comparar-venta-cuenca-ec-vs-ilhavo-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-cuenca-ec-vs-ilhavo-pt> |
 | [Venta en Cuenca (Ecuador): Baños es el barrio más barato (US$ 135.000) y Nulti el más caro (US$ 377.500) (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-ecuador-f3243/barrios-mas-baratos-y-caros-venta-cuenca-ecuador.html) | <https://www.aptologia.com/estudios/barrios-mas-baratos-y-caros-venta-cuenca-ecuador> |
